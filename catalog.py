@@ -73,7 +73,6 @@ def list_top(category: str, n: int = 5, brand: Optional[str] = None) -> List[Dic
         items = [x for x in items if x.get("brand") == brand]
     return items[:n]
 
-from .utils import format_currency
 
 
 # ---------- PRINTING FUNCTIONS ----------
