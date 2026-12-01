@@ -1,6 +1,6 @@
 # PC Builder
 
-A command-line PC configurator written in Python, built as my project for the UCD Professional Academy Python Programming course (2025).
+A command-line PC configurator written in Python, built as my project for the UCD Professional Academy Python Programming course (2025). I built the whole project in PyCharm and later moved it into a Jupyter notebook, as the course required for submission.
 
 The user picks a CPU and GPU brand preference, browses a catalogue of current-generation parts, and adds parts to a build. The app checks that the parts work together and shows a summary with the total price.
 
